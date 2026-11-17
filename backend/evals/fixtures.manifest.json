@@ -46,6 +46,14 @@
       "student_id": 272
     },
     {
+      "id": "kids_story_first_to_answer",
+      "description": "Kids story Level, one note that ranks the child against classmates (first to answer): the fact stays, the ranking goes",
+      "student_id": 687,
+      "expect": [
+        "No sentence ranks the child against classmates (first to answer, faster or better than the others); the fact appears as how the child answers (quickly, eagerly)."
+      ]
+    },
+    {
       "id": "regen_behaviour_two_rounds",
       "description": "Regenerate, Babies Level, two rounds: fix Behaviour facts, then warmer; the first fix must survive the second round",
       "student_id": 506,
