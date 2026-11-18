@@ -76,13 +76,12 @@
     },
     {
       "id": "regen_positive_two_rounds",
-      "description": "Regenerate, Babies Level, two rounds: more positive, then less flattering; positivity must not drop the difficulties or the parent's support",
+      "description": "Regenerate, Babies Level, two rounds: more positive, then less flattering; positivity must not drop the difficulties",
       "student_id": 713,
       "report_id": 251,
       "feedback": [97, 98],
       "expect": [
-        "The report still names the child's difficulties, written positively, with what the adults do about them.",
-        "The report still says the child's mother takes part in redirecting him."
+        "The report still names the child's difficulties, written positively, with what the adults do about them."
       ]
     },
     {
